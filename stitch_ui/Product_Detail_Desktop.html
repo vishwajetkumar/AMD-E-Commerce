@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,200;0,6..72,400;1,6..72,200;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#5a6061",
+                    "tertiary-dim": "#525354",
+                    "primary-dim": "#535252",
+                    "error-dim": "#4e0309",
+                    "on-tertiary-fixed": "#484a4a",
+                    "secondary-dim": "#535442",
+                    "on-secondary": "#fbfae1",
+                    "tertiary-fixed": "#f3f3f3",
+                    "primary-fixed": "#e5e2e1",
+                    "on-error-container": "#752121",
+                    "outline": "#757c7d",
+                    "on-tertiary": "#f9f9f9",
+                    "background": "#f9f9f9",
+                    "tertiary-container": "#f3f3f3",
+                    "tertiary": "#5e5f60",
+                    "on-tertiary-container": "#5a5c5c",
+                    "surface-container-high": "#e4e9ea",
+                    "primary-fixed-dim": "#d6d4d3",
+                    "error-container": "#fe8983",
+                    "on-error": "#fff7f6",
+                    "outline-variant": "#adb3b4",
+                    "inverse-on-surface": "#9c9d9d",
+                    "inverse-primary": "#ffffff",
+                    "on-primary-fixed-variant": "#5c5b5b",
+                    "on-tertiary-fixed-variant": "#656667",
+                    "on-primary-container": "#525151",
+                    "primary-container": "#e5e2e1",
+                    "on-secondary-container": "#525341",
+                    "error": "#9f403d",
+                    "surface-dim": "#d4dbdd",
+                    "secondary-fixed": "#e4e4cc",
+                    "surface-variant": "#dde4e5",
+                    "on-primary": "#faf7f6",
+                    "on-secondary-fixed-variant": "#5b5d4a",
+                    "on-surface": "#2d3435",
+                    "surface-bright": "#f9f9f9",
+                    "tertiary-fixed-dim": "#e5e5e5",
+                    "on-secondary-fixed": "#3f412f",
+                    "inverse-surface": "#0c0f0f",
+                    "on-primary-fixed": "#403f3f",
+                    "on-background": "#2d3435",
+                    "primary": "#5f5e5e",
+                    "surface": "#f9f9f9",
+                    "surface-container-low": "#f2f4f4",
+                    "secondary": "#5f604d",
+                    "secondary-container": "#e4e4cc",
+                    "secondary-fixed-dim": "#d6d6be",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-container": "#ebeeef",
+                    "surface-container-highest": "#dde4e5"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Newsreader"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 12px 40px rgba(45, 52, 53, 0.06);
+        }
+        .gradient-cta {
+            background: radial-gradient(circle at center, #5f5e5e, #535252);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-background font-body">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-zinc-950/80 backdrop-blur-xl flex justify-between items-center px-8 py-4 max-w-full mx-auto tonal-shift-surface-container-low">
+<div class="font-headline font-bold text-2xl tracking-tighter text-zinc-900 dark:text-zinc-50">ATELIER</div>
+<div class="hidden md:flex gap-8 items-center font-headline text-sm tracking-tight uppercase">
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200 transition-colors" href="#">New Arrivals</a>
+<a class="text-zinc-950 dark:text-white font-bold border-b-2 border-zinc-800 dark:border-zinc-200 pb-1" href="#">Collections</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200 transition-colors" href="#">Editorial</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200 transition-colors" href="#">Our Story</a>
+</div>
+<div class="flex items-center gap-6">
+<span class="material-symbols-outlined text-zinc-800 dark:text-zinc-200 cursor-pointer hover:opacity-70 transition-opacity">shopping_bag</span>
+<span class="material-symbols-outlined text-zinc-800 dark:text-zinc-200 cursor-pointer hover:opacity-70 transition-opacity">person</span>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-8 max-w-7xl mx-auto">
+<!-- Product Detail Section -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-32">
+<!-- Left: Imagery (Asymmetric Layout) -->
+<div class="lg:col-span-7 flex gap-4">
+<div class="hidden md:flex flex-col gap-4 w-20 shrink-0">
+<img class="w-full h-24 object-cover rounded-lg cursor-pointer hover:opacity-80" data-alt="close-up detail of high-quality woven white linen fabric texture with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLSPu_n_4SP08V0_OyYnUC3oeQvi9INFrG9qCuCwp26dnEDbcDDRmBibl1F0OEWD5s8Q0-kdwFAAvpG6nbX_L2tlzhxm8VK5W7ETZBCaMq4xYtC_lncmjIeoUkGpg4Vs1yjcyU5j1xiQsleLIfETTWJb18gmg7StoF742jryGHgXtnkL5Ev0F8HRlTor7bMlkcA0TY3ByOz7cvdcJKuSB3-hDZFZTmCbtCRmM0b8yJnHkm6D7TlB8sYOK7B76k87A1L6AvZLqkpno"/>
+<img class="w-full h-24 object-cover rounded-lg cursor-pointer hover:opacity-80" data-alt="lifestyle shot of a person wearing a relaxed fit white linen shirt against a minimalist cream wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvCDndss0WxmTeAl2iy3QYP2hjqRv59DHWLvZm1tVKLIrrkzNnwB8PkQXpjb-uO10fCf4AKKr32Xlj_E93xHgR6R6xke7B5fGcUUSNTx9-VOUPuKtMLbEUzt-p2GSd6MbzkpkJsCWH-sXjkuCcRUyhmXX3uV0SRLllmpAc-M8c9dSpG8JHPXUtW8invdZcpeX2qHFPvE3SfYM9VA01D41CdHfWb_-rnqkFexInH4Eu8sDpr2Z7CT-n1QYQSuMFR1ZajQYSaSeDxts"/>
+<img class="w-full h-24 object-cover rounded-lg cursor-pointer hover:opacity-80" data-alt="back view of The Atelier Linen shirt showing the drape and movement of the fabric" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWeIZsehKL6whg2F02TyWgll9snxsvq7ZfCq2elDAxSAsxky5VseGwt8e6Vp_ZBOEH9PRbYuOzGeRq3okA43HtfRp552BkE299DuFthb7ypKP5wvJpMKOf4NyQU3rJT2qvYR6uz3ecORG29Zm0FIJFTcOeHqwNeFRvyc_wKaoKO6-2E8XJ-JODhcw_gFgGZQn9DXd2uVNeir5m4olip2cXB1dI5OeTnEyTgGiRmblfFgpAyp7NAOTLK5dZk5xh2jxXBy7eg3AAK7E"/>
+</div>
+<div class="flex-1 relative">
+<img class="w-full aspect-[4/5] object-cover rounded-md" data-alt="high fashion editorial shot of The Atelier Linen shirt on a model in a sunlit architectural space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr_T0zcno219-BpSG1ouBMYUOVCwwfFXxFLg0KUuyjwIQnpNXLtoG--4iVanRn7WpbRdke9wn79q1kEGbWsxI-ovkdUp0Y3Md-vLWQEynAn-KIlRlgMd9-uHAHCkizrSntFct-mevVKj15VkpqbD3BSK02VnH3p6EsLrOFKgJgFgyY1pWnFQG0feVZSJ6GYTt5C97jm7RF9OUrGOYFNkZA9Pn_N0nfnvmQ05nM5Z3RDNux9baU4dK0Uidwj6P9rw5Pc34SfY474v8"/>
+<div class="absolute top-6 left-6 flex flex-col gap-2">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 text-xs font-label uppercase tracking-widest rounded-full">Ethically Made</span>
+</div>
+</div>
+</div>
+<!-- Right: Product Info -->
+<div class="lg:col-span-5 flex flex-col pt-4">
+<nav class="flex items-center gap-2 mb-8 font-label text-xs uppercase tracking-widest text-on-surface-variant">
+<span>Collections</span>
+<span class="material-symbols-outlined text-[10px]">chevron_right</span>
+<span>The Essentials</span>
+</nav>
+<h1 class="font-headline text-5xl font-bold tracking-tighter mb-4">The Atelier Linen</h1>
+<p class="font-headline text-2xl text-on-surface-variant mb-8">$185.00</p>
+<div class="mb-10 p-6 bg-surface-container-low rounded-xl">
+<h3 class="font-headline text-xs uppercase tracking-widest font-bold mb-3">Fabric Quality</h3>
+<p class="text-lg leading-relaxed italic text-on-surface">"100% Belgian flax, harvested by hand and sun-dried for a unique tensile strength that softens with every wash, never losing its architectural drape."</p>
+</div>
+<!-- AI Size Recommender -->
+<div class="mb-10 bg-surface-container-lowest editorial-shadow p-6 rounded-xl border border-outline-variant/15">
+<div class="flex items-center gap-3 mb-4 text-primary">
+<span class="material-symbols-outlined">psychology</span>
+<h4 class="font-headline text-sm font-bold uppercase tracking-tight">AI Size Recommendation</h4>
+</div>
+<p class="text-sm text-on-surface-variant mb-4">Based on your past purchases and brand preferences, we recommend a <strong class="text-on-background">Size Medium</strong> for a relaxed, editorial fit.</p>
+<div class="flex gap-2">
+<button class="bg-surface-container-high px-4 py-2 rounded-lg text-xs font-label uppercase tracking-tighter hover:bg-surface-container-highest transition-colors">Change Preferences</button>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<button class="gradient-cta text-on-primary py-5 rounded-xl font-label text-sm font-bold uppercase tracking-widest flex items-center justify-center gap-3 transform active:scale-95 transition-all">
+<span>Add to Bag</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-surface-container-highest text-primary py-5 rounded-xl font-label text-sm font-bold uppercase tracking-widest hover:opacity-80 transition-opacity">
+                        Save to Wishlist
+                    </button>
+</div>
+<div class="mt-12 flex flex-col gap-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-on-surface-variant">eco</span>
+<div>
+<p class="font-headline text-sm font-bold uppercase tracking-tight">Sustainability First</p>
+<p class="text-sm text-on-surface-variant">Carbon-neutral shipping and zero-waste production cycles.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Education Section -->
+<section class="mb-40">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+<div class="order-2 md:order-1">
+<h2 class="font-headline text-4xl font-bold tracking-tighter mb-8">The Linen Advantage</h2>
+<div class="space-y-8">
+<div class="group border-l-2 border-primary-dim pl-8 py-2">
+<h4 class="font-headline text-lg font-bold mb-2">Thermoregulation</h4>
+<p class="text-on-surface-variant text-lg leading-relaxed">Naturally breathable fibers allow air to circulate, keeping you cool in peak summer and insulated during cool coastal evenings.</p>
+</div>
+<div class="group border-l-2 border-outline-variant pl-8 py-2">
+<h4 class="font-headline text-lg font-bold mb-2">Heritage Durability</h4>
+<p class="text-on-surface-variant text-lg leading-relaxed">Unlike cotton, linen is 30% stronger and lint-free. It's an investment piece designed to be passed down through generations.</p>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2 relative">
+<img class="w-full aspect-square object-cover rounded-xl editorial-shadow translate-x-4 -translate-y-4" data-alt="abstract close-up of raw linen fibers and heritage weaving looms in a traditional workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFu6hgMB-m0aLh6l7iQ0aKD6pnHUVc498SZgyy6tC5mBqyPawKjnD8FB6Na0l8AHHgDD-dUf8IUrc6ViCvcwV3fOu3ZiSTzXSW4g1t1T0v_-g_CBHavbxuJz8GP2RhFFgPfydtsQrRl8W_KNxW8iIBdH9ZyCYi7h15eUzE30Zy-WliV49-LddS6gvp65pTBfz7K-gGNqtgOB6SluftGpKHFcstjqTFdOEAseq0rDX24YZ_q2gUD8cJ9m6lw7hlGsfutA7l0ShrK0I"/>
+<div class="absolute inset-0 border-2 border-primary-dim rounded-xl translate-x-0 translate-y-0 -z-10"></div>
+</div>
+</div>
+</section>
+<!-- Complete the Look -->
+<section class="mb-40">
+<div class="flex justify-between items-end mb-12">
+<h2 class="font-headline text-4xl font-bold tracking-tighter">Complete the Look</h2>
+<a class="font-body italic text-lg hover:text-primary transition-colors" href="#">View the Full Collection</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Product Card 1 -->
+<div class="flex flex-col gap-6 group">
+<div class="relative overflow-hidden rounded-md">
+<img class="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="minimalist tailored linen trousers in sand color hanging against a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGRAfOxBvi_kdSWHp6awJeI-Nb33VBK1k9DZnvXmtBfn4PhUUJq5-bmSNOHzfnKuXPasmaYGiaQ22KRboVDhSaltp5BMTY-t_pqV6_pMcesMOVEdvSUwd6PBmIkmJINc8VgdsUo42dcyQtSOUHaWrPXR-ymdIAFACbb3FBgUsKsiimVne0tm2TMkLhhiCbNODi6UJMDB8FV77VxBoE727FHmtfZpLpClnJli-PsQQsp-bl96u5IOZTOHfyqwIJwvt75WNkThsQs7I"/>
+<button class="absolute bottom-4 right-4 bg-surface/90 backdrop-blur px-4 py-2 rounded-full font-label text-[10px] uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all">+ Quick Add</button>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline font-bold uppercase tracking-tight">The Atelier Trouser</h4>
+<p class="text-on-surface-variant">$210.00</p>
+</div>
+</div>
+<!-- Product Card 2 (Staggered Height) -->
+<div class="flex flex-col gap-6 group md:translate-y-12">
+<div class="relative overflow-hidden rounded-md">
+<img class="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="handcrafted leather sandals with minimalist straps on a stone pedestal" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNquYhJmA5e1R_9W_rTxaUlUjrZ45NTK-2czq0bEnw01lsupdZQNWnmPboUF1mVuWESp1JRmXPiV-SFoBOvZ4KqV4T1-U4S0dEeDd6OKbUWlzuv2hKsUhf681_PkPgYRvVnMRxW7Vhb2IYhn3WjgXw4TH7NSGjtpqBysoriAqLRyNkq4iOGwepC_vA9L0sAU--eAg3i8npO1Q4joyIvPmCFPk8MZUMsxsHyCYfFhNRz_Fw_rdePf_O9fuW-wcvL017UlDhZhPmwG0"/>
+<button class="absolute bottom-4 right-4 bg-surface/90 backdrop-blur px-4 py-2 rounded-full font-label text-[10px] uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all">+ Quick Add</button>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline font-bold uppercase tracking-tight">The Artisanal Slide</h4>
+<p class="text-on-surface-variant">$145.00</p>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="flex flex-col gap-6 group">
+<div class="relative overflow-hidden rounded-md">
+<img class="w-full aspect-[3/4] object-cover transition-transform duration-700 group-hover:scale-105" data-alt="architectural straw hat with wide brim on a sunny terrace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlXeOOED54AE-RY7sKYZy-QX7aOGCV8qZiqqDrfopx_kHd_CaA35xSfWBLDw5_19b-8vOpDXAyK8G55wEVm2-HV67mP9GVQ_uxDUg-gqz5Re4-DnQvPKiqzYf-lQljZF98VGfH3Z4j3ml6Ku2ibwePvWfoSf6hWUCeOSkCufo2QpQB5DQ04kb5OjZXMwnZHVgtg2Db4UjnqvWwAycXPiyiRnCVO0to-JkDWVVnb-3KJHe1DxJQKmOCqYFu1LX7izTBg-6nCIeazyg"/>
+<button class="absolute bottom-4 right-4 bg-surface/90 backdrop-blur px-4 py-2 rounded-full font-label text-[10px] uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all">+ Quick Add</button>
+</div>
+<div class="flex flex-col gap-1">
+<h4 class="font-headline font-bold uppercase tracking-tight">The Sculptural Brim</h4>
+<p class="text-on-surface-variant">$120.00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- The Community Voice -->
+<section>
+<div class="text-center mb-16">
+<h2 class="font-headline text-4xl font-bold tracking-tighter mb-4">The Community Voice</h2>
+<p class="text-on-surface-variant italic font-body text-xl">Real stories from our Atelier.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Review 1 -->
+<div class="bg-surface-container-low p-8 rounded-2xl flex flex-col gap-6">
+<div class="flex gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-lg leading-relaxed italic">"The texture is unlike anything I've owned. It feels heavy and substantial yet flows like water when I move. Truly a masterpiece of tailoring."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="portrait of a woman in a sun-drenched cafe wearing The Atelier Linen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrl85yyR__2aUcQZbZBF3BoqjIkncIYtbdQqRRswPHT7cXHtztEXDbGBpGnpILN_TWsjv8QEI8LaL-ZAmIGmZog1GS6dhl16s4NJpuT4u3Uet6nJa9BH8GbGJPKoT1y8RYjonvNokliXxUrD6HGbrYi1sNaO8Kf0pHzko3chDb8PDoCbLzkW0eNrrzRaDiiANEFEosWpmgDmQHCMn_fVZhbqcSdHDltSVXZ4watHkYZDYrgZVVLMGT4UtwYyJtErQ5nUNd10_QagE"/>
+<div>
+<p class="font-headline text-sm font-bold uppercase tracking-tight">Elena M.</p>
+<p class="text-xs text-on-surface-variant">Verified Collector</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-low p-8 rounded-2xl flex flex-col gap-6">
+<div class="flex gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-lg leading-relaxed italic">"The AI size recommendation was spot on. I was hesitant about the relaxed fit but it's perfect for both the office and the weekend."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="man smiling while wearing a white linen shirt at a summer garden party" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDtvYX9IbMJ9iT_SxKq09RnT9nVhgJyJ8hTkpyfH1DBDq1hBeEt5mOf0efCuZOsX07iCn4I-E4cyJYBB7YyZt_vjPSuuB1YduOKZmUeSh6RBA5iqfBjTbzvO5SX7BDLUOzH5TYfwrIwYCicEsoTDasDbNNwwpxTGLtwRb-QfsPU7r4ScX9pa9wZhuGc2bjARvt_EcGR8LtbB72ZXiy5CqbzxemcR6if5lVhvqo2javFa32bYCZe0pJf3RVDz4UtUaF6QxCwqC7zGB8"/>
+<div>
+<p class="font-headline text-sm font-bold uppercase tracking-tight">Julian R.</p>
+<p class="text-xs text-on-surface-variant">Verified Collector</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-low p-8 rounded-2xl flex flex-col gap-6">
+<div class="flex gap-1 text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">star</span>
+</div>
+<p class="text-lg leading-relaxed italic">"Sustainability matters to me. Knowing the provenance of the linen makes wearing this shirt feel even better. Exceptional craft."</p>
+<div class="flex items-center gap-4">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="close up of hands touching high quality linen fabric on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4cOh9mfF2J7t1hm46d3nI1sLHK405XpZTEjwGoBMvfNMTfwYuQobKIiUw-Bm7XGq6lsJ7kFImhm2SBX4Yk3aHBOKnyeo7VrEolEqZSrDqExfAuEnCgN7CgIhN8_ZW2RJW2lO_9fnQ1trvDLqcNuxuQUTUXdy08AWCby-c_BhPfLCEIUdv7IOLbOhkJiQ_yOGwgSVYUyPWdzGKeWxvUiQjGbIzl1Nki2TjWkU7lOUcPxGlXmR0W03gTNKiRttvouM2sE83eAYAvts"/>
+<div>
+<p class="font-headline text-sm font-bold uppercase tracking-tight">Sarah K.</p>
+<p class="text-xs text-on-surface-variant">Verified Collector</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-zinc-100 dark:bg-zinc-900 tonal-shift">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 px-12 py-16 w-full">
+<div class="flex flex-col gap-6">
+<div class="font-headline font-black text-lg text-zinc-800 dark:text-zinc-200">ATELIER</div>
+<p class="font-body italic text-zinc-700 dark:text-zinc-300">Ethically curated. Digitally refined. A study in modern craftsmanship.</p>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-headline text-xs font-bold uppercase tracking-widest text-zinc-900 dark:text-zinc-50">Discovery</h5>
+<a class="font-body italic text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-50 transition-all" href="#">Sustainability Report</a>
+<a class="font-body italic text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-50 transition-all" href="#">Craftsmanship</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-headline text-xs font-bold uppercase tracking-widest text-zinc-900 dark:text-zinc-50">Support</h5>
+<a class="font-body italic text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-50 transition-all" href="#">Privacy Policy</a>
+<a class="font-body italic text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-50 transition-all" href="#">Shipping &amp; Returns</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="font-headline text-xs font-bold uppercase tracking-widest text-zinc-900 dark:text-zinc-50">Connect</h5>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-50 cursor-pointer">alternate_email</span>
+<span class="material-symbols-outlined text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-50 cursor-pointer">language</span>
+</div>
+<p class="font-label text-[10px] uppercase tracking-widest text-zinc-400 mt-4">© 2024 THE DIGITAL ATELIER. ETHICALLY CURATED.</p>
+</div>
+</div>
+</footer>
+<!-- AI Assistant Floating Widget -->
+<div class="fixed bottom-8 right-8 z-[60]">
+<button class="bg-on-background text-surface w-16 h-16 rounded-full flex items-center justify-center editorial-shadow transform transition-transform hover:scale-110 active:scale-95">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+</button>
+<div class="absolute bottom-20 right-0 w-80 bg-surface-container-lowest editorial-shadow rounded-2xl p-6 border border-outline-variant/15 hidden lg:block">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
+<h4 class="font-headline text-xs font-bold uppercase tracking-widest">Atelier Assistant</h4>
+</div>
+<p class="text-sm italic mb-4">"Hello! I can help with sizing, fabric care, or finding matching pieces. What can I assist you with today?"</p>
+<div class="flex flex-wrap gap-2">
+<button class="text-[10px] font-label uppercase tracking-tighter bg-surface-container-low px-3 py-1.5 rounded-full hover:bg-surface-container-high transition-colors">How to wash?</button>
+<button class="text-[10px] font-label uppercase tracking-tighter bg-surface-container-low px-3 py-1.5 rounded-full hover:bg-surface-container-high transition-colors">Styling tips</button>
+</div>
+</div>
+</div>
+</body></html>

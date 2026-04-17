@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#5a6061",
+                        "tertiary-dim": "#525354",
+                        "primary-dim": "#535252",
+                        "error-dim": "#4e0309",
+                        "on-tertiary-fixed": "#484a4a",
+                        "secondary-dim": "#535442",
+                        "on-secondary": "#fbfae1",
+                        "tertiary-fixed": "#f3f3f3",
+                        "primary-fixed": "#e5e2e1",
+                        "on-error-container": "#752121",
+                        "outline": "#757c7d",
+                        "on-tertiary": "#f9f9f9",
+                        "background": "#f9f9f9",
+                        "tertiary-container": "#f3f3f3",
+                        "tertiary": "#5e5f60",
+                        "on-tertiary-container": "#5a5c5c",
+                        "surface-container-high": "#e4e9ea",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "error-container": "#fe8983",
+                        "on-error": "#fff7f6",
+                        "outline-variant": "#adb3b4",
+                        "inverse-on-surface": "#9c9d9d",
+                        "inverse-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-tertiary-fixed-variant": "#656667",
+                        "on-primary-container": "#525151",
+                        "primary-container": "#e5e2e1",
+                        "on-secondary-container": "#525341",
+                        "error": "#9f403d",
+                        "surface-dim": "#d4dbdd",
+                        "secondary-fixed": "#e4e4cc",
+                        "surface-variant": "#dde4e5",
+                        "on-primary": "#faf7f6",
+                        "on-secondary-fixed-variant": "#5b5d4a",
+                        "on-surface": "#2d3435",
+                        "surface-bright": "#f9f9f9",
+                        "tertiary-fixed-dim": "#e5e5e5",
+                        "on-secondary-fixed": "#3f412f",
+                        "inverse-surface": "#0c0f0f",
+                        "on-primary-fixed": "#403f3f",
+                        "on-background": "#2d3435",
+                        "primary": "#5f5e5e",
+                        "surface": "#f9f9f9",
+                        "surface-container-low": "#f2f4f4",
+                        "secondary": "#5f604d",
+                        "secondary-container": "#e4e4cc",
+                        "secondary-fixed-dim": "#d6d6be",
+                        "surface-tint": "#5f5e5e",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#ebeeef",
+                        "surface-container-highest": "#dde4e5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Newsreader"],
+                        "label": ["Manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            background: rgba(249, 249, 249, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .cta-gradient {
+            background: radial-gradient(circle at center, #5f5e5e, #535252);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 glass-nav flex justify-between items-center px-8 py-4 max-w-full mx-auto tonal-shift-surface-container-low">
+<div class="font-headline font-bold text-2xl tracking-tighter text-zinc-900">ATELIER</div>
+<div class="hidden md:flex items-center space-x-10 font-headline text-sm tracking-tight uppercase">
+<a class="text-zinc-500 hover:text-zinc-800 transition-colors" href="#">New Arrivals</a>
+<a class="text-zinc-950 font-bold border-b-2 border-zinc-800 pb-1" href="#">Collections</a>
+<a class="text-zinc-500 hover:text-zinc-800 transition-colors" href="#">Editorial</a>
+<a class="text-zinc-500 hover:text-zinc-800 transition-colors" href="#">Our Story</a>
+</div>
+<div class="flex items-center space-x-6 text-zinc-800">
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[921px] w-full overflow-hidden flex items-center justify-center">
+<div class="absolute inset-0 z-0">
+<img alt="Editorial fashion photography" class="w-full h-full object-cover object-center" data-alt="High-end editorial fashion shot of a model in a minimal beige architectural space with sharp shadows and soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI0FiIacWu0Ez-nxzzFRxCM1OT4f0jUrjWHn--DXr-I2qqCXzUSIqrr111Vx9MseP5Zr6Zr1H0jQzCijA2GV3g6DWJ-6h7rpwcM2nUHI88pPlJzrztnEDeZndi1F8pIPbakn2bsczL7AxU5bATgVKja95IFib1d8XuSqc8eRyrg2awJBkkxGvZPu9gopMlbeUo6OmLmGxCh8IGRROJbEEp9jzhSlZfzIuUUoBp7HkYLd6SGejWDF8ovaRt5_FY8yLL81boapo83O4"/>
+<div class="absolute inset-0 bg-black/5"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl">
+<h1 class="font-headline text-7xl md:text-8xl font-extrabold tracking-tighter text-on-surface mb-6">THE AUTUMN ATELIER</h1>
+<p class="font-body text-xl md:text-2xl italic text-on-surface-variant max-w-2xl mx-auto mb-10">A curation of timeless silhouettes and ethical craftsmanship for the discerning contemporary wardrobe.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="cta-gradient text-on-primary px-10 py-4 rounded-xl font-headline font-bold text-sm uppercase tracking-widest hover:opacity-90 transition-all">Explore Collection</button>
+<button class="bg-surface-container-highest text-primary px-10 py-4 rounded-xl font-headline font-bold text-sm uppercase tracking-widest hover:bg-surface-container-high transition-all">View Lookbook</button>
+</div>
+</div>
+</section>
+<!-- Category Navigation -->
+<section class="py-16 px-8 flex justify-center overflow-x-auto whitespace-nowrap bg-surface">
+<div class="flex space-x-12 border-b border-outline-variant/15 pb-8">
+<button class="font-headline text-sm font-bold tracking-widest uppercase text-on-surface border-b border-on-surface pb-2">Men</button>
+<button class="font-headline text-sm font-medium tracking-widest uppercase text-on-surface-variant hover:text-on-surface transition-colors">Women</button>
+<button class="font-headline text-sm font-medium tracking-widest uppercase text-on-surface-variant hover:text-on-surface transition-colors">Casual</button>
+<button class="font-headline text-sm font-medium tracking-widest uppercase text-on-surface-variant hover:text-on-surface transition-colors">Formal</button>
+<button class="font-headline text-sm font-medium tracking-widest uppercase text-on-surface-variant hover:text-on-surface transition-colors">Trending</button>
+</div>
+</section>
+<!-- AI Recommendations: Style for You -->
+<section class="px-8 md:px-16 py-24 bg-surface-container-low">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div>
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-body text-sm italic mb-4 inline-block">Atelier AI Intelligence</span>
+<h2 class="font-headline text-5xl font-extrabold tracking-tighter text-on-surface">Style for You</h2>
+</div>
+<p class="font-body text-lg text-on-surface-variant max-w-md italic text-right">Personalized selections based on your aesthetic profile and past curated journeys.</p>
+</div>
+<!-- Bento Grid Recommendations -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Large Featured Card -->
+<div class="md:col-span-7 group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl h-[600px] mb-4">
+<img alt="Structured wool coat" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Detail shot of a premium charcoal wool overcoat with visible texture, draped over an oak chair in a minimalist studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSj0rSRfFNnZfeKc0HFuzgf3nfXbFmfAxNm9xCJlzEPz_ptseE-a6A-5Gj7wd062T_Ww2FIoILEm-CS6PHSYZkXYdeSoVT0wxdfnN2ewcSW3xF92UJeV5PSsdoAejuurj3AY5gpxEwp1iA_XVid6KVvV48BerKhqIwfgZCEHkez59E0p0BamrZVRkYsp7RIs3f1CPDnhablQbK_o--48EyITeJkLXbinb1YxUsf3IhBD-CO208qY-7XPSoV2QNEXXrD3r5E9Mk2DU"/>
+<div class="absolute top-6 left-6">
+<span class="bg-surface-container-lowest/80 backdrop-blur-md px-4 py-2 rounded-full font-headline font-bold text-xs uppercase text-primary">High Match (98%)</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline font-bold text-xl text-on-surface">Structured Merino Overcoat</h3>
+<p class="font-body text-on-surface-variant italic">Anthracite • Ethically Sourced Wool</p>
+</div>
+<span class="font-headline font-medium text-lg">$845</span>
+</div>
+</div>
+<!-- Column of smaller cards -->
+<div class="md:col-span-5 grid grid-rows-2 gap-8">
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl h-[284px] mb-4">
+<img alt="Linen trousers" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up of high-waisted linen trousers in cream, focusing on the refined stitching and button detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5WtJGrwgHaeYrZ-xI3OR7zhJ1OWT2emtmI6Ed16heivuJQeAbJYzVfrewPWCXaioBfhhxu7ZgvtwQOXTFrk2x7bWLw_I0No19kNnhu_dWAOtStwaZ_45w_BJ3SuL_wMgZyMX6096fBWn2pRf_bl2JfGZ9mhELhPYzC3mnlM6sUTXGv4LtELAyDXYnY-Z6rK13rb4_eJ3ALHdZvBgQzYrRVHdWrvROpCqDH0xDsxlinj-wO05OWoMvq2xH-4CorBbDTGJyQdti6tc"/>
+</div>
+<div class="flex justify-between">
+<h3 class="font-headline font-bold text-lg text-on-surface">Tapered Linen Trouser</h3>
+<span class="font-headline font-medium text-lg">$210</span>
+</div>
+</div>
+<div class="group cursor-pointer">
+<div class="relative overflow-hidden rounded-xl h-[284px] mb-4">
+<img alt="Silk scarf" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A delicate silk scarf with abstract earth-toned patterns flowing in a gentle breeze against a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkZwKi4oy3CbNFoELlGLdSLMBYcBLFKaXNUMpB1VzRBM8iaGeCuvnLky4_VIy-xj6DqnCgdhgp06APHI8DQygf5kkif04mShJTg7GnsSCEgbjqik-PnmM4shYoUZxibzYcmdAUjR-BHV_9IwwWmJZqkdJitXKP-avadxQDBFOR-m8hrP0ATjUbPjm_wC_krnAnf3wvI71kUA0nZ2fuCTwshsGha-_lnHHJlDC0hV1dtdASDsHh4_jiCNc-JVtU6CYji83TaOTrer8"/>
+</div>
+<div class="flex justify-between">
+<h3 class="font-headline font-bold text-lg text-on-surface">Atelier Monogram Silk Scarf</h3>
+<span class="font-headline font-medium text-lg">$145</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Fashion Literacy Section -->
+<section class="px-8 md:px-16 py-32 bg-background">
+<div class="max-w-7xl mx-auto">
+<div class="mb-24 text-center">
+<h2 class="font-headline text-6xl font-extrabold tracking-tighter text-on-surface mb-4">Fashion Literacy</h2>
+<p class="font-body text-xl text-on-surface-variant italic">In-depth explorations into craftsmanship, ethics, and the art of dressing.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div class="order-2 lg:order-1">
+<span class="font-headline text-xs font-bold uppercase tracking-[0.2em] text-primary mb-6 block">Editorial • Volume 12</span>
+<h3 class="font-headline text-4xl md:text-5xl font-extrabold text-on-surface leading-tight mb-8">The Slow Silk Revolution: Tracing the Thread</h3>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed mb-10">
+                            Discover how our collective of artisans in Lyon is redefining luxury through heritage techniques that respect both the silkworm and the weaver. An educational journey into the heart of responsible manufacturing.
+                        </p>
+<a class="font-body text-xl italic text-primary group flex items-center gap-3 hover:gap-5 transition-all" href="#">
+                            Read the Story 
+                            <span class="material-symbols-outlined transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="order-1 lg:order-2 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-xl">
+<img alt="Artisan at work" class="w-full h-full object-cover" data-alt="Hands of an artisan working on a traditional loom with fine cream-colored silk threads in a sunlit workshop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5QDfdiD33Wl-UXE9z7YzQlzJb2WlQvDVJ3Zlh6urh9CDkyrwDozhLVZ3Df7-q0OdAVxKma_3lle-s4BJdU80NCbKuU4mj3xQBQsL0EI0xXcHMuXhBdjClOMPNwK8Yn3oHUzvcDR2_c5s7_zI9FNm1zSW3QV0R59jnRRnYnlbdYtGdRs32yH9O03_WHlMSy2GVxPjRHG9xVqD3nQ8KOc2FgnNICO7AOtEZCmQz1bTFdvqtGlrNoBMAoxLiD1YLXgX9dez0-UVZY70"/>
+</div>
+<!-- Asymmetric overlapping element -->
+<div class="absolute -bottom-12 -left-12 bg-secondary-container p-12 rounded-xl hidden md:block max-w-[280px]">
+<p class="font-body text-lg italic text-on-secondary-container">"Luxury is not about excess, but the honesty of the process."</p>
+<p class="font-headline text-xs font-bold uppercase mt-4 text-on-secondary-container/60">— Pierre V., Master Weaver</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Secondary Articles -->
+<section class="px-8 md:px-16 pb-32">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="space-y-6">
+<img alt="Ethical leather" class="w-full aspect-video object-cover rounded-lg" data-alt="Natural vegetable-tanned leather hides stacked in a workshop with organic textures and earthy tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbUgabau52AeZCJV42bAYprU7X77VaPJszablJomj3yRstnohfuAyrredxkFArAusLofiDSzI9-1H7ZbBhDmcZkAWuezO-RaGHdqHRUyofTsRemEDs7MhhfBlrCPvfGI4tQvBuK6uzEhIeFOfNQ10xvkvvZ6axZAHFCV91bGnKp5h2xHXo5fmzhJn7VRhpe0vW7sO5yyPy_-jPkFkFD8cHpoeBq887l8ISR2iawtsuHSu-h7IsFc2CBgJ4hlT8E8S4US_eVzT29sY"/>
+<h4 class="font-headline text-2xl font-bold text-on-surface">Ethics of Tanning</h4>
+<p class="font-body text-on-surface-variant">The environmental cost of chrome-free leather production.</p>
+</div>
+<div class="space-y-6">
+<img alt="Capsule wardrobe" class="w-80 h-auto object-cover rounded-lg mx-auto" data-alt="Minimalist clothing rack with 10 essential pieces in monochrome shades against a clean white wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB98kmTtiTQa-vvIICUWqMgg5KFnN259FbrxR7s2HgNBcH2uVtxNw-d416TXNOMoEoyCmroZFZ3w0G4k80y65YrNHPJaBHZtTZu5Hh-WbI_ne7IkNp5vcSFCvI2RZySo4UpjrRgwDAjPV-GPVyLdVp0ehXpJb2x5TdmPrJZKss8aDNDtsre3VzgYC5RsrRJdAo6XPqyCcGu0pId6u70zE0OTmZxDWGJ-spZCNiafH92wfjWRSY9FPi8chewaaVLIT2Nv3ySOeKARIE"/>
+<h4 class="font-headline text-2xl font-bold text-on-surface">The 10-Piece Pivot</h4>
+<p class="font-body text-on-surface-variant">How to build a functional capsule wardrobe that lasts decades.</p>
+</div>
+<div class="space-y-6">
+<img alt="Sustainable cotton" class="w-full aspect-video object-cover rounded-lg" data-alt="Close up of organic cotton bolls in a field at sunset with warm lens flare and natural details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxNbKLq-hlw5rb47Z3S1r3L8M8ZMQ1gUn4P5VsWNpOSO4mwP2O3eo6szvJbvemhCyjrmIzn-hi-Y8IZkB7XHUoYdKNt2D48bT7WeEhyp07_bn5pqGD2f2UobtBMnb411M6Xuq09802XZpTTlU2lD5N0V4nO30TApswHCV38X56x_brILCtama3KRoZvvYl-ApbipQjmym9riSNeasCtqTNSOazQXiLbrq_5-9uQPPZihA4uVCkhooVP6n843GcyUEKyX7HfQ2w80Y"/>
+<h4 class="font-headline text-2xl font-bold text-on-surface">Boll to Button</h4>
+<p class="font-body text-on-surface-variant">Tracing the supply chain of GOTS certified organic cotton.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-24 bg-zinc-100 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 px-12 py-16 tonal-shift">
+<div class="space-y-6">
+<div class="font-headline font-black text-lg text-zinc-800">ATELIER</div>
+<p class="font-body text-base italic text-zinc-700">Ethically curated. Honestly made. The digital home for modern craftsmanship.</p>
+</div>
+<div class="flex flex-col space-y-4">
+<h5 class="font-headline text-xs font-bold uppercase tracking-widest text-zinc-400">Discover</h5>
+<a class="font-body text-base italic text-zinc-700 hover:text-zinc-900 transition-all" href="#">Collections</a>
+<a class="font-body text-base italic text-zinc-700 hover:text-zinc-900 transition-all" href="#">Editorial</a>
+<a class="font-body text-base italic text-zinc-700 hover:text-zinc-900 transition-all" href="#">Craftsmanship</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h5 class="font-headline text-xs font-bold uppercase tracking-widest text-zinc-400">Service</h5>
+<a class="font-body text-base italic text-zinc-700 hover:text-zinc-900 transition-all" href="#">Shipping &amp; Returns</a>
+<a class="font-body text-base italic text-zinc-700 hover:text-zinc-900 transition-all" href="#">Sustainability Report</a>
+<a class="font-body text-base italic text-zinc-700 hover:text-zinc-900 transition-all" href="#">Privacy Policy</a>
+</div>
+<div class="flex flex-col space-y-4">
+<h5 class="font-headline text-xs font-bold uppercase tracking-widest text-zinc-400">Copyright</h5>
+<p class="font-body text-base italic text-zinc-700">© 2024 THE DIGITAL ATELIER. ETHICALLY CURATED.</p>
+<div class="flex space-x-4 mt-4">
+<span class="material-symbols-outlined text-zinc-500 cursor-pointer" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined text-zinc-500 cursor-pointer" data-icon="camera">camera</span>
+</div>
+</div>
+</footer>
+</body></html>
